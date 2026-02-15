@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+}
+
+/* Fondo rosado pastel */
+.contenedor{
+    background: #ffd1dc;  
+    width: 100vw;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* centra verticalmente */
+    align-items: center;     /* centra horizontalmente */
+
+    text-align: center;
+}
+
+
+/* Texto */
+p{
+    font-size: xx-large;
+    margin-bottom: 20px; /* espacio pequeño debajo */
+}
+
+/* Imagen centrada */
+img{
+    display: block;
+    margin: 0 auto;
+}
+
+/* Botones más grandes */
+button{
+    font-size: 32px;          /* más grande */
+    padding: 20px 40px;       /* más grande */
+    background-color: #ff4c4c;
+    color: white;
+    border: none;
+    border-radius: 15px;      /* un poco más redondeado */
+    cursor: pointer;
+    margin: 10px;             /* espacio entre botones */
+}
+
+/* efecto hover */
+button:hover{
+    background-color: #ff1a1a;
+    transition: 0.3s;
+}
+
+/* QUITAMOS el translate que dañaba el centrado */
+/* #yesBtn{
+    transform: translate(-100%,0);
+} */
